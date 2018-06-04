@@ -86,3 +86,9 @@ the object. So if dashboard 371 is named "Monthly Profit", the file will be name
 `Dashboard_371_Monthly Profit.json`. Spaces and other special characters in the object name
 are not escaped in any way when making the file, so scripts that process these files should
 be carefully about quoting the filenames.
+
+# Running As an Alternate User
+
+If you have an administrator account, you may wish to create or import content owned by another user. Gazer provides an easy way to change your session to that user's identity temporarily. Any command you run will then run as if that user was running it. The alternate user does not need to have API3 credentials setup.
+
+In order to do this, simply use the switch `--su=USER_ID`. For example, the command `gzr space create "New Space" 508 --host=looker.example.com --su=93` will create a new space named "New Space" in space 508, owned by user 93.
