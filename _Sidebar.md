@@ -1,5 +1,7 @@
-[Home](https://github.com/deangelo-llooker/gzr/wiki)
+[Home](/deangelo-llooker/gzr/wiki)
 
-[Getting Started with Gazer](https://github.com/deangelo-llooker/gzr/wiki/Getting-Started)
+[Getting Started with Gazer](/deangelo-llooker/gzr/wiki/Getting-Started)
 
-[Gazer Philosophy](https://github.com/deangelo-llooker/gzr/wiki/Gazer-Philosophy)
+[Gazer Philosophy](/deangelo-llooker/gzr/wiki/Gazer-Philosophy)
+
+[Command Reference](/deangelo-llooker/gzr/wiki/Command-Reference)
