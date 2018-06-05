@@ -74,9 +74,13 @@ The command `gzr space tree [FILTER_SPEC] --host=looker.example.com` displays a 
 
 # Managing Scheduled Plans
 
-## List All Scheduled Plans
+## List All Enabled Scheduled Plans
 
 `gzr plan ls --host=looker.example.com`
+
+## List Disabled Scheduled Plans
+
+`gzr plan ls --disabled --host=looker.example.com`
 
 ## Display Scheduled Plan Details
 
