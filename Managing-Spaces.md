@@ -15,6 +15,8 @@ When the FILTER_SPEC is a title like "Daily Reports" the spaces will be searched
 
 When the FILTER_SPEC is a number like "100", the space with id 100 will be listed.
 
+The special space id **lookml** is used to store LookML dashboards. `gzr space ls lookml` will list LookML dashboards.
+
 ## Fetching Top Level or Root Spaces
 
 The command `gzr space top --host=looker.example.com` displays the top level spaces for a server. This will normally be 'Shared' and 'Users' but in "closed systems" there may be others defined.
