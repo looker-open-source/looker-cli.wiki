@@ -16,3 +16,7 @@
 
 `gzr user disable USER_ID --host=looker.example.com`
 
+## Enable a User
+
+`gzr user enable USER_ID --host=looker.example.com`
+
