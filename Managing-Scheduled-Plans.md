@@ -36,3 +36,11 @@ When importing a scheduled plan, the switches `--enable` and `--disable` can be 
 
 `gzr plan import PLAN_FILE dashboard DASHBOARD_ID --host=looker.example.com`
 
+## Run a Scheduled Plan manually
+
+`gzr plan runit PLAN_ID --host=looker.example.com`
+
+## Report All Scheduled Plan Failures
+
+`gzr plan failures --host=looker.example.com` will list all the plans that have failed in their most recent attempt. The `--plain` switch can be used to provide the data without extra formatting. Using `cut` and `xargs` the plan id can be fed to `gzr plan runit` so that failed plans can be retried in bulk.
+
