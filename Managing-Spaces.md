@@ -40,3 +40,7 @@ The command `gzr space tree [FILTER_SPEC] --host=looker.example.com` displays a 
 ## Export a Space
 
 `gzr space export SPACE_ID --host=looker.example.com`
+
+## Import a Space
+
+Not yet native. [Here's an interim solution](https://github.com/looker-open-source/gzr/issues/35)
