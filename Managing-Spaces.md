@@ -21,6 +21,15 @@ The special space id **lookml** is used to store LookML dashboards. `gzr space l
 
 The command `gzr space top --host=looker.example.com` displays the top level spaces for a server. This will normally be 'Shared' and 'Users' but in "closed systems" there may be others defined.
 
+In version v0.2.36 the command has been enhanced to use support the `--fields` and `--plain` options. So in a
+bash shell the top level space ids can be retrieved and loaded into a bash array like this...
+```
+read -d '' -a top_spaces <<< $(gzr space top --host looker.example.com --fields id --plain)
+for space_id in "${top_spaces[@]}"; do
+  echo "Space ${space_id} is a top space"
+done
+```
+
 ## Display the Space Hierarchy in a Tree
 
 The command `gzr space tree [FILTER_SPEC] --host=looker.example.com` displays a space and all its subspaces, dashboards, and looks in a tree format. The FILTER_SPEC follows the same rules as for `gzr space ls`.
